@@ -1,0 +1,287 @@
+{
+    "general": {
+      "websiteName": "Francilia Rp",
+      "websiteUrl": "francilia-rp.noxzi-dev.fr",
+
+      "socialNetwork": [
+        {
+          "name": "Instagram",
+          "logo": "",
+          "link": "https://www.instagram.com/francialiarp"
+        },
+        {
+          "name": "Facebook",
+          "logo": "",
+          "link": "https://www.facebook.com/profile.php?id=61573971660646"
+        },
+        {
+          "name": "Youtube",
+          "logo": "",
+          "link": "https://youtube.com/@france-immersion?si=Rk28qKWfg9gaW8yQ"
+        },
+        {
+          "name": "Discord",
+          "logo": "",
+          "link": "https://discord.gg/wyvyXeyrTk"
+        },
+        {
+          "name": "TopServer",
+          "logo": "",
+          "link": "https://top-serveurs.net/gta/francilia-rp"
+        },
+        {
+          "name": "TikTok",
+          "logo": "",
+          "link": "https://www.tiktok.com/@franciliarp"
+        }
+      ],
+
+      "serverTeams" : [
+        {
+          "name": "John Flores",
+          "role": "Fondateur",
+          "avatar": "https://cdn.discordapp.com/avatars/652852356450353152/94e8980e6d47f0f8ede075d363eb727b.webp?size=80"
+        },
+        {
+          "name": "Jill Valentine",
+          "role": "Fondateur",
+          "avatar": "https://cdn.discordapp.com/guilds/1269188770293612647/users/512717195567038474/avatars/347da8c7d0102c1a65333c414228e776.webp?size=128"
+        },
+        {
+          "name": "Berry Lemoine",
+          "role": "Administrateur en test",
+          "avatar": "https://cdn.discordapp.com/guilds/1269188770293612647/users/946284221150949396/avatars/b78c87ad176f4d276a7826dfa3d74935.webp?size=128"
+        }
+      ],
+
+      "sererUrlConnect" : "https://cfx.re/join/jlpk94"
+    },
+
+    "testimonials": [
+        {
+            "quote": "Pour l'equipe de fondation toujours au top et toujours la pour remonter le moral et faire sourire des fonda de qualités et tres serieux des amours.",
+            "name": "Lucas Martin",
+            "role": "Joueur, Francilia Rp",
+            "avatar": "https://cdn.builder.io/api/v1/image/assets/TEMP/7e33fc7483e9d5c28d03c174ab1364144d1310eee8d7b4bde94246109d645fb1"
+        },
+        {
+            "quote": "Équipe Staff très réactive et un serveur de qualité qui mérite de réussir à avoir une grande population. C'est un réel plaisir de jouer avec tous les joueurs.",
+            "name": "Cyprien",
+            "role": "Joueur, Francilia Rp",
+            "avatar": "https://cdn.discordapp.com/avatars/401731522522120192/3ca105478f2a2a301eac59262d3a883a.webp?size=80"
+        }
+    ],
+
+    "features": [
+        {
+            "icon": "https://cdn.builder.io/api/v1/image/assets/TEMP/183ae387a4c5def75d75fbd8543e86273cb730dd73c1423aabf7a845604bab6f",
+            "title": "Explorez des scénarios captivants et des interactions authentiques avec les joueurs.",
+            "description": "Nous offrons une expérience de jeu inégalée avec des fonctionnalités personnalisées.",
+            "action": "Découvrir",
+            "linkButton": "/reglement"
+          },
+          {
+            "icon": "https://cdn.builder.io/api/v1/image/assets/TEMP/32d0c2ada1a85c16b9c6355c7b8382a4c4e44fb55be9431456227cab760d3660",
+            "title": "Rejoignez une communauté dynamique et engageante pour des aventures sans fin.",
+            "description": "Participez à des événements réguliers et à des missions palpitantes.",
+            "action": "Rejoindre",
+            "linkButton": "https://discord.gg/wyvyXeyrTk"
+          },
+          {
+            "icon": "https://cdn.builder.io/api/v1/image/assets/TEMP/a8fb74ef56784e527176c135407ead8f187e5d8edc487316c237489a51f4a964",
+            "title": "Profitez d'une personnalisation avancée pour votre personnage et votre véhicule.",
+            "description": "Créez votre propre histoire dans un monde riche et interactif.",
+            "action": "Jouer",
+            "linkButton": "https://cfx.re/join/jlpk94"
+          }
+    ],
+
+    "features2": [
+        {
+            "icon": "https://cdn.builder.io/api/v1/image/assets/TEMP/183ae387a4c5def75d75fbd8543e86273cb730dd73c1423aabf7a845604bab6f",
+            "title": "Découvrez comment plonger dans l'univers immersif de France Immersion.",
+            "description": "Pour commencer, téléchargez le client FiveM et créez votre personnage.",
+            "action": "Jouer",
+            "linkButton": "https://cfx.re/join/jlpk94"
+          },
+          {
+            "icon": "https://cdn.builder.io/api/v1/image/assets/TEMP/32d0c2ada1a85c16b9c6355c7b8382a4c4e44fb55be9431456227cab760d3660",
+            "title": "Explorez nos règles et guides pour une expérience de jeu optimale et enrichissante.",
+            "description": "Consultez notre documentation pour maîtriser les bases du RP.",
+            "action": "Apprendre",
+            "linkButton": "/reglement/ig"
+          },
+          {
+            "icon": "https://cdn.builder.io/api/v1/image/assets/TEMP/a8fb74ef56784e527176c135407ead8f187e5d8edc487316c237489a51f4a964",
+            "title": "Rejoignez notre communauté et commencez à interagir avec d'autres joueurs.",
+            "description": "Connectez-vous à notre serveur et vivez des histoires inoubliables.",
+            "action": "Rejoindre",
+            "linkButton": "https://discord.gg/wyvyXeyrTk"
+          }
+    ],
+
+    "statistics" : {
+        "eventsPerWeek": "75%",
+        "nbPlayerConnected": "100"
+    },
+
+    "products" : [
+        {
+            "id": 1,
+            "idUrl": "1000coins",
+            "name": "1000 coins",
+            "saleOn": true,
+            "price": { "old": 155, "new": 135 },
+            "text": "ESX Framework",
+            "imgUrl": "https://i.ibb.co/v47BfSgf/Nbankig-Minia.png",
+            "video": "https://www.youtube.com/embed/_t1UwndTugo",
+            "description": [
+              { "name": "mSquareMenu", "link": "https://www.youtube.com/watch?v=_t1UwndTugo" },
+              { "name": "bBoutiqueV2", "link": "https://www.youtube.com/watch?v=fzffoInbT5U" },
+              { "name": "bPolice", "link": "https://youtu.be/nu3V5NnE6lo" },
+              { "name": "bClothing", "link": "https://www.youtube.com/watch?v=" }
+            ]
+        },
+        {
+            "id": 2,
+            "idUrl": "2000-coins",
+            "name": "2000 coins",
+            "saleOn": false,
+            "price": { "old": 25, "new": 25 },
+            "linkToBuy" : "",
+            "text": "ESX Framework",
+            "imgUrl": "https://i.ibb.co/v47BfSgf/Nbankig-Minia.png",
+            "video": "https://www.youtube.com/embed/_t1UwndTugo",
+            "description": [
+              { "name": "mSquareMenu", "link": "https://www.youtube.com/watch?v=_t1UwndTugo" },
+              { "name": "bBoutiqueV2", "link": "https://www.youtube.com/watch?v=fzffoInbT5U" },
+              { "name": "bPolice", "link": "https://youtu.be/nu3V5NnE6lo" },
+              { "name": "bClothing", "link": "https://www.youtube.com/watch?v=" }
+            ]
+        }
+    ],
+
+    "events" : [
+      {
+        "id": 1,
+        "idUrl": "grand-tournoi-de-combat-15-03-2025",
+        "title": "Grand Tournoi de Combat",
+        "date": "2025-03-15T18:00:00",
+        "endDate": "2025-03-16T02:00:00",
+        "location": "Arène Centrale, District Nord, Francilia",
+        "description": "Affrontez les meilleurs combattants de Francilia dans ce tournoi annuel. Les participants s'affronteront dans diverses catégories pour remporter le titre de champion et des récompenses exceptionnelles. Une soirée VIP suivra l'événement avec les finalistes.",
+        "imageUrl": "https://i.ibb.co/v47BfSgf/Nbankig-Minia.png",
+        "isPast": false,
+        "organizer": "Gerant événement",
+        "rewardPool": "$250,000",
+        "additionalImages": [
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400"
+        ],
+        "details": [
+          "Frais d'inscription: $10,000",
+          "Armes autorisées: corps-à-corps uniquement",
+          "Soins médicaux disponibles sur place",
+          "Sécurité renforcée pendant tout l'événement"
+        ],
+        "program": [
+          { "time": "18:00", "activity": "Ouverture des portes & inscriptions" },
+          { "time": "19:00", "activity": "Début des phases éliminatoires" },
+          { "time": "21:00", "activity": "Demi-finales" },
+          { "time": "22:30", "activity": "Finale et remise des prix" },
+          { "time": "23:30", "activity": "Soirée VIP avec les finalistes" }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Grand prix de F1",
+        "date": "2025-03-05T18:00:00",
+        "endDate": "2025-03-06T02:00:00",
+        "location": "Arène Centrale, District Nord, Francilia",
+        "description": "Affrontez les meilleurs combattants de Francilia dans ce tournoi annuel. Les participants s'affronteront dans diverses catégories pour remporter le titre de champion et des récompenses exceptionnelles. Une soirée VIP suivra l'événement avec les finalistes.",
+        "imageUrl": "https://i.ibb.co/v47BfSgf/Nbankig-Minia.png",
+        "isPast": true,
+        "organizer": "Gerant événement",
+        "rewardPool": "$250,000",
+        "additionalImages": [
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400"
+        ],
+        "details": [
+          "Frais d'inscription: $10,000",
+          "Armes autorisées: corps-à-corps uniquement",
+          "Soins médicaux disponibles sur place",
+          "Sécurité renforcée pendant tout l'événement"
+        ],
+        "program": [
+          { "time": "18:00", "activity": "Ouverture des portes & inscriptions" },
+          { "time": "19:00", "activity": "Début des phases éliminatoires" },
+          { "time": "21:00", "activity": "Demi-finales" },
+          { "time": "22:30", "activity": "Finale et remise des prix" },
+          { "time": "23:30", "activity": "Soirée VIP avec les finalistes" }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Grand Tournoi de Combat",
+        "date": "2025-03-09T18:00:00",
+        "endDate": "2025-03-10T02:00:00",
+        "location": "Arène Centrale, District Nord, Francilia",
+        "description": "Affrontez les meilleurs combattants de Francilia dans ce tournoi annuel. Les participants s'affronteront dans diverses catégories pour remporter le titre de champion et des récompenses exceptionnelles. Une soirée VIP suivra l'événement avec les finalistes.",
+        "imageUrl": "https://i.ibb.co/v47BfSgf/Nbankig-Minia.png",
+        "isPast": false,
+        "organizer": "Gerant événement",
+        "rewardPool": "$250,000",
+        "additionalImages": [
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400",
+          "/api/placeholder/600/400"
+        ],
+        "details": [
+          "Frais d'inscription: $10,000",
+          "Armes autorisées: corps-à-corps uniquement",
+          "Soins médicaux disponibles sur place",
+          "Sécurité renforcée pendant tout l'événement"
+        ],
+        "program": [
+          { "time": "18:00", "activity": "Ouverture des portes & inscriptions" },
+          { "time": "19:00", "activity": "Début des phases éliminatoires" },
+          { "time": "21:00", "activity": "Demi-finales" },
+          { "time": "22:30", "activity": "Finale et remise des prix" },
+          { "time": "23:30", "activity": "Soirée VIP avec les finalistes" }
+        ]
+      }
+
+    ],
+
+    "faqData": [
+      {
+        "question": "Dans quel secteur Hydro se déplace ?",
+        "answer": "Deux-Sèvres/Vendée/Maine-et-Loire/Loire-Atlantique/Île de France."
+      },
+      {
+        "question": "Quel matériel utilisez-vous ?",
+        "answer": "Sonorisation : LD Systems, RCF <br> Eclairage: Clay Paky, ADJ, AFX, ROBE... <br> Mixage DJ: Pioneer DDJ FLXDJ ou Régie CDJ 3000 <br> Mixage son retour/façade: Midas, Yamaha... <br> Structure/levage : ASD/Work Lift"
+      },
+      {
+        "question": "Quel style musical en clubs/festivals ?",
+        "answer": "Urbain FR/US, Shatta, Afro House, Hardstyle/Hardtechno"
+      },
+      {
+        "question": "Comment faire une demande de devis ?",
+        "answer": "For its first event of the year, DJCSI conducted a workshop on Git and GitHub."
+      },
+      {
+        "question": "Dans quel secteur Hydro se déplace ?",
+        "answer": "Deux-Sèvres/Vendée/Maine-et-Loire/Loire-Atlantique/Île de France."
+      }
+    ]
+
+
+
+  }
